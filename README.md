@@ -16,7 +16,7 @@ Prefer to run it locally over stdio? See [onomark-mcp](https://github.com/infobe
 
 | Tool | What it does | Cost |
 |---|---|---|
-| `trademark_search` | Check a brand name against live US & Canada trademarks: verdict (`conflict` / `high_risk` / `review` / `clear`), matches and a plain-language risk explanation. | 100 → 50 credits by monthly volume |
+| `trademark_search` | Check a brand name against nine trademark registers — the US & EU queried live, and Canada, Singapore, Brazil, Chile, Colombia, Peru and Ecuador from ONOMARK's own register databases, each with its coverage note: verdict (`conflict` / `high_risk` / `review` / `clear`), matches and a plain-language risk explanation. | 100 → 50 credits by monthly volume |
 | `trademark_logo_check` | Compare your logo with the official logos of conflicting registered marks (US/EU): image reference, estimated similarity, OCR text. An automatic estimate, not a legal ruling. | 200 credits |
 | `validate_vat` | EU VAT number against the official consultation service, with consultation number when you provide your own VAT as requester. | 1 credit |
 | `validate_iban` | IBAN structure (ISO 13616, mod-97, country, SEPA zone). | 1 credit |
