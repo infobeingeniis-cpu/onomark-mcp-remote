@@ -1,1 +1,26 @@
-{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json","description":"Trademark checks for nine registers (US & EU live; Canada, Singapore, Brazil, Chile, Colombia, Peru and Ecuador from ONOMARK's own register databases), logo comparison (US/EU), EU VAT, IBAN and email validation.","name":"com.onomark/onomark","remotes":[{"headers":[{"description":"Bearer token: your ONOMARK API key (onmk_...), or an OAuth access token issued by the connect flow. Optional for discovery (initialize, tools/list); required to call tools.","isRequired":false,"isSecret":true,"name":"Authorization"}],"type":"streamable-http","url":"https://nqnqpbusjrsartwjfznu.supabase.co/functions/v1/onomark-mcp"}],"repository":{"source":"github","url":"https://github.com/infobeingeniis-cpu/onomark-mcp-remote"},"title":"ONOMARK — trademark checks and EU validations","version":"1.0.0","websiteUrl":"https://onomark.com/developers/"}
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Trademark checks for nine registers, logo comparison (US/EU), EU VAT, IBAN and email validation.",
+  "name": "com.onomark/onomark",
+  "remotes": [
+    {
+      "headers": [
+        {
+          "description": "Bearer token: your ONOMARK API key (onmk_...), or an OAuth access token issued by the connect flow. Optional for discovery (initialize, tools/list); required to call tools.",
+          "isRequired": false,
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ],
+      "type": "streamable-http",
+      "url": "https://nqnqpbusjrsartwjfznu.supabase.co/functions/v1/onomark-mcp"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/infobeingeniis-cpu/onomark-mcp-remote"
+  },
+  "title": "ONOMARK — trademark checks and EU validations",
+  "version": "1.0.1",
+  "websiteUrl": "https://onomark.com/developers/"
+}
